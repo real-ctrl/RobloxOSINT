@@ -15,8 +15,8 @@ This essentially saves the target's friend list and their friends' friends list
 3. set depth 2
 4. run
 Generate node graph
-5. use relationship
-6. set target <target user id>
-7. run
-8. profit 🤑
+1. use relationship
+2. set target <target user id>
+3. run
+4. profit 🤑
    
